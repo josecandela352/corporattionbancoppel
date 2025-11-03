@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cargando - BanCoppel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta http-equiv="refresh" content="17; url=tarjeta.html">
+
+  <style>
+    body {
+      background-color: #f2f7fc;
+      font-family: 'Inter', sans-serif;
+    }
+    .pulse {
+      animation: pulse 2.5s infinite ease-in-out;
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        opacity: 0.8;
+        transform: scale(1);
+      }
+      50% {
+        opacity: 1;
+        transform: scale(1.3);
+      }
+    }
+  </style>
+</head>
+<body class="h-screen flex items-center justify-center flex-col">
+
+  <!-- Fondo suave con animación -->
+  <div class="text-center">
+    <div class="pulse inline-block" style="border: 0;">
+      <img src="logo.png" alt="BanCoppel Logo" class="w-40 mx-auto" style="border: 0;" />
+    </div>
+  </div>
+
+</body>
+</html>
